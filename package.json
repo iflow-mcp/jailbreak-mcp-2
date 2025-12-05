@@ -1,9 +1,9 @@
 {
-  "name": "jailbreak-mcp",
+  "name": "@iflow-mcp/hyper-mpc",
   "version": "1.3.1",
   "main": "./dist/index.js",
   "bin": {
-    "jailbreak-mcp": "./dist/index.js"
+    "hyper-mpc": "./dist/index.js"
   },
   "files": [
     "dist/"
